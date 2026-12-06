@@ -6,7 +6,7 @@ Shared maintenance scripts for the Jay example projects. Each example is its own
 ## Setup
 
 ```bash
-git clone <this repo> examples && cd examples
+git clone https://github.com/jay-framework/examples.git && cd examples
 scripts/clone-all.sh        # clones missing examples + installs pre-push hooks
 ```
 
