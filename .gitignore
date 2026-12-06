@@ -2,6 +2,7 @@
 # Example projects (see repos.txt) are separate git repos and stay ignored.
 /*
 !/.gitignore
+!/LICENSE
 !/README.md
 !/repos.txt
 !/scripts/
