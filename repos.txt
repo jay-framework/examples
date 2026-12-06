@@ -1,0 +1,5 @@
+# Example projects managed by this repo: <directory> <git-url>
+# Each is its own git repo, ignored by the parent. Clone missing ones with scripts/clone-all.sh.
+jay-onsko-shop    https://github.com/jay-framework/onsko-shop-template.git
+jay-store-light   git@github.com:jay-framework/example-store-light.git
+jay-studio-store  git@github.com:jay-framework/example-studio-store.git

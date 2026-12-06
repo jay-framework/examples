@@ -1,0 +1,9 @@
+# Allowlist: only the shared scripts and manifest are tracked here.
+# Example projects (see repos.txt) are separate git repos and stay ignored.
+/*
+!/.gitignore
+!/README.md
+!/repos.txt
+!/scripts/
+node_modules/
+.DS_Store
