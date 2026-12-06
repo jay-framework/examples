@@ -19,7 +19,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = resolve(__dirname, '..');
 const LOCK_FILES = ['package-lock.json', 'yarn.lock', 'pnpm-lock.yaml'];
 
-const PRIVATE_PREFIX = /https:\/\/npm\.dev\.wixpress\.com\/api\/npm\/npm-repos\//g;
+const PRIVATE_PREFIX = /https?:\/\/npm\.dev\.wixpress\.com\/(?:api\/npm\/npm-repos\/)?/g;
 const PUBLIC_PREFIX = 'https://registry.npmjs.org/';
 const FORBIDDEN = /wixpress\.com/;
 
