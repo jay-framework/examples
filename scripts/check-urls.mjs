@@ -10,6 +10,13 @@
  */
 
 const URLS = [
+  'https://npm.dev.wixpress.com/@jay-framework%2faiditor-overlays',
+  'https://npm.dev.wixpress.com/@jay-framework%2faiditor-navigation',
+  'https://npm.dev.wixpress.com/@jay-framework%2faiditor-motion',
+  'https://npm.dev.wixpress.com/@jay-framework%2faiditor-layouts',
+  'https://npm.dev.wixpress.com/@jay-framework%2faiditor-inputs',
+  'https://npm.dev.wixpress.com/@jay-framework%2faiditor-galleries',
+  'https://npm.dev.wixpress.com/@jay-framework%2faiditor-borders',
   'https://npm.dev.wixpress.com/glob-parent',
   'https://npm.dev.wixpress.com/api/npm/npm-repos/@jay-framework/design-system-validator/-/design-system-validator-0.26.0.tgz',
   'https://npm.dev.wixpress.com/api/npm/npm-repos/@jay-framework/wix-members/-/wix-members-0.26.0.tgz',
