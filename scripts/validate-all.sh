@@ -51,6 +51,16 @@ fi
 echo -e "${BOLD}Validating ${#projects[@]} projects${RESET}"
 
 failed_projects=()
+starters_failed=0
+
+banner "starter catalog"
+stage "starters (create-jay)"
+if node "$SCRIPT_DIR/validate-starters.mjs"; then
+  success "starters"
+else
+  fail "starter catalog has problems (starters.json / plugin-apps.json / thumbnails)"
+  starters_failed=1
+fi
 
 for project_dir in "${projects[@]}"; do
   project_name="$(basename "$project_dir")"
@@ -77,6 +87,9 @@ done
 
 echo ""
 echo -e "${CYAN}${BOLD}$(printf '═%.0s' $(seq 1 60))${RESET}"
+if [ $starters_failed -ne 0 ]; then
+  echo -e "${RED}${BOLD}  Starter catalog failed validation${RESET}"
+fi
 if [ ${#failed_projects[@]} -eq 0 ]; then
   echo -e "${GREEN}${BOLD}  All ${#projects[@]} projects passed validation${RESET}"
 else
@@ -85,4 +98,4 @@ fi
 echo -e "${CYAN}${BOLD}$(printf '═%.0s' $(seq 1 60))${RESET}"
 echo ""
 
-[ ${#failed_projects[@]} -eq 0 ]
+[ ${#failed_projects[@]} -eq 0 ] && [ $starters_failed -eq 0 ]
