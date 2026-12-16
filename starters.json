@@ -10,7 +10,7 @@
       "ref": "main",
       "apps": [
         { "appDefId": "215238eb-22a5-4c36-9e7b-e7c08025e04e", "name": "Wix Stores" },
-        { "appDefId": "TODO-confirm", "name": "Wix Members" }
+        { "appDefId": "b976560c-3122-4351-878f-453f337b7245", "name": "Wix Members" }
       ]
     },
     {
