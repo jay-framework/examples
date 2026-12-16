@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "starters": [
+    {
+      "id": "onsko-shop",
+      "title": "Onsko shop",
+      "description": "A Wix Stores template with an animated homepage, product listing, product detail pages and a shopping cart.",
+      "thumbnail": "thumbnails/onsko-shop.png",
+      "repoUrl": "https://github.com/jay-framework/onsko-shop-template.git",
+      "ref": "main",
+      "apps": [
+        { "appDefId": "215238eb-22a5-4c36-9e7b-e7c08025e04e", "name": "Wix Stores" },
+        { "appDefId": "TODO-confirm", "name": "Wix Members" }
+      ]
+    },
+    {
+      "id": "store-light",
+      "title": "Store light",
+      "description": "A minimal storefront with product listing, product pages with variants, and a shopping cart.",
+      "thumbnail": "thumbnails/store-light.png",
+      "repoUrl": "https://github.com/jay-framework/example-store-light.git",
+      "ref": "main",
+      "apps": [{ "appDefId": "215238eb-22a5-4c36-9e7b-e7c08025e04e", "name": "Wix Stores" }]
+    },
+    {
+      "id": "studio-store",
+      "title": "Studio store",
+      "description": "A bold, brutalist storefront with an asymmetric product grid, product pages and a cart in black, white and cyan.",
+      "thumbnail": "thumbnails/studio-store.png",
+      "repoUrl": "https://github.com/jay-framework/example-studio-store.git",
+      "ref": "main",
+      "apps": [{ "appDefId": "215238eb-22a5-4c36-9e7b-e7c08025e04e", "name": "Wix Stores" }]
+    }
+  ]
+}
